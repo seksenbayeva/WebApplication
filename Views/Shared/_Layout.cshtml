@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>@ViewData["Title"] - Our site</title>
+
+    <!-- Стили шаблона -->
+    <link rel="stylesheet" href="~/css/normalize.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/andersen-template.webflow.f60bfc146.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    @RenderSection("Head", required: false)
+</head>
+<body>
+    <!-- хедер/навигация из шаблона -->
+    <header>
+        @* вставь сюда разметку шапки *@
+        <div data-animation="over-left" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar w-nav">
+            <div class="container---main navbar-container">
+                <div class="navbar-row">
+                    <a href="/" aria-current="page" class="nav-logo w-inline-block w--current"><img src="images/logo.svg" alt="Company Logo" class="main-nav-logo white" /></a><div class="nav-menu-wrapper">
+                        <nav role="navigation" class="nav-menu w-nav-menu"><div class="nav-links"><a href="/" aria-current="page" class="nav-link w--current">Overview</a><div data-hover="true" data-delay="400" data-w-id="1f32b2ef-5d23-d0af-1824-dc4af2dc2ccc" class="mega-dropdown w-dropdown"><div class="nav-link w-dropdown-toggle"><div>Pages</div><div class="dropdown-circle"></div></div><nav class="dropdown-wrapper w-dropdown-list"><div class="dropdown-mega-wrapper"><div class="dropdown-mega"><div class="mega-dropdown-columns"><div class="mega-dropdown-column"><div class="dropdown-title">Pages</div><a href="/home/home-1" class="mega-dropdown-link w-inline-block"><div>Home 1</div></a><a href="/home/home-2" class="mega-dropdown-link w-inline-block"><div>Home 2</div></a><a href="/home/home-3" class="mega-dropdown-link w-inline-block"><div>Home 3</div></a><a href="/company/about-1" class="mega-dropdown-link w-inline-block"><div>About 1</div></a><a href="/company/about-2" class="mega-dropdown-link w-inline-block"><div>About 2</div></a><a href="/company/about-3" class="mega-dropdown-link w-inline-block"><div>About 3</div></a></div><div class="mega-dropdown-column"><div class="dropdown-title">Pages</div><a href="/company/contact-1" class="mega-dropdown-link w-inline-block"><div>Contact 1</div></a><a href="/company/contact-2" class="mega-dropdown-link w-inline-block"><div>Contact 2</div></a><a href="/company/contact-3" class="mega-dropdown-link w-inline-block"><div>Contact 3</div></a><a href="/company/services" class="mega-dropdown-link w-inline-block"><div>Services</div></a><a href="/company/team" class="mega-dropdown-link w-inline-block"><div>Our Team</div></a><a href="/" aria-current="page" class="mega-dropdown-link w-inline-block w--current"><div>All 40 Pages</div></a></div><a id="w-node-_7d7ff699-ddab-7447-37ef-16cfe48bdb82-f2dc2cc2" href="/" aria-current="page" class="mega-dropdown-cta w-inline-block w--current"><div class="hover-image-link mega"><img src="images/case-study-02.webp" alt="" sizes="100vw" srcset="images/case-study-02-p-500.webp 500w, images/case-study-02-p-800.webp 800w, images/case-study-02-p-1080.webp 1080w, images/case-study-02-p-1600.webp 1600w, images/case-study-02.webp 1920w" class="hover-image" /></div><div class="mega-dropdown-text"><div>Ultra Premium Template</div><div class="white-body-text">Andersen comes with over 40 useful pages.</div></div></a><div id="w-node-_7d7ff699-ddab-7447-37ef-16cfe48bdb8a-f2dc2cc2" class="mega-dropdown-column"><div class="dropdown-title">Info</div><a href="/template/licenses" class="mega-dropdown-link w-inline-block"><div>Licenses</div></a><a href="/template/style-guide" class="mega-dropdown-link w-inline-block"><div>Style Guide</div></a><a href="/template/changelog" class="mega-dropdown-link w-inline-block"><div>Changelog</div></a></div></div></div></div></nav></div><div data-hover="true" data-delay="400" data-w-id="1f32b2ef-5d23-d0af-1824-dc4af2dc2cdf" class="dropdown w-dropdown"><div class="nav-link w-dropdown-toggle"><div>Information</div><div class="dropdown-circle"></div></div><nav class="dropdown-wrapper w-dropdown-list"><div class="dropdown-menu"><a href="/template/style-guide" class="dropdown-link">Style guide</a><a href="/template/licenses" class="dropdown-link">Licenses</a><a href="/template/changelog" class="dropdown-link">Changelog</a><a href="https://mediumrare.shop/?utm_source=webflow.io&amp;utm_medium=template-demo&amp;utm_campaign=Andersen%20Webflow%20Demo&amp;utm_content=Information%20Dropdown" target="_blank" class="dropdown-link">More Webflow templates</a></div></nav></div><div class="nav-menu-button"><a data-wf--button--variant="large" href="https://mmra.re/purchaseandersen" target="_blank" class="button w-variant-25557a4e-06dc-3969-bf0c-432cce6b2ad0 w-inline-block"><div class="button-text-wrapper"><div class="button-text">Buy now</div><div class="button-text">Buy now</div></div></a></div></div></nav><div data-open-product="" data-wf-cart-type="modal" data-wf-cart-query="query Dynamo3 {
+  database {
+    id
+    commerceOrder {
+      comment
+      extraItems {
+        name
+        pluginId
+        pluginName
+        price {
+          decimalValue
+          string
+          unit
+          value
+        }
+      }
+      id
+      startedOn
+      statusFlags {
+        hasDownloads
+        hasSubscription
+        isFreeOrder
+        requiresShipping
+      }
+      subtotal {
+        decimalValue
+        string
+        unit
+        value
+      }
+      total {
+        decimalValue
+        string
+        unit
+        value
+      }
+      updatedOn
+      userItems {
+        count
+        id
+        price {
+          value
+          unit
+          decimalValue
+          string
+        }
+        product {
+          id
+          cmsLocaleId
+          draft
+          archived
+          f_ec_product_type_2dr10dr: productType {
+            id
+            name
+          }
+          f_name_: name
+          f_sku_properties_3dr: skuProperties {
+            id
+            name
+            enum {
+              id
+              name
+              slug
+            }
+          }
+        }
+        rowTotal {
+          decimalValue
+          string
+          unit
+          value
+        }
+        sku {
+          cmsLocaleId
+          draft
+          archived
+          f_main_image_4dr: mainImage {
+            url
+            file {
+              size
+              origFileName
+              createdOn
+              updatedOn
+              mimeType
+              width
+              height
+              variants {
+                origFileName
+                quality
+                height
+                width
+                s3Url
+                error
+                size
+              }
+            }
+            alt
+          }
+          f_sku_values_3dr: skuValues {
+            property {
+              id
+            }
+            value {
+              id
+            }
+          }
+          id
+        }
+        subscriptionFrequency
+        subscriptionInterval
+        subscriptionTrial
+      }
+      userItemsCount
+    }
+  }
+  site {
+    commerce {
+      id
+      businessAddress {
+        country
+      }
+      defaultCountry
+      defaultCurrency
+      quickCheckoutEnabled
+    }
+  }
+}" data-wf-page-link-href-prefix="" class="w-commerce-commercecartwrapper" data-node-type="commerce-cart-wrapper">
+                            <a class="w-commerce-commercecartopenlink nav-link cart-link w-inline-block" role="button" aria-haspopup="dialog" aria-label="Open cart" data-node-type="commerce-cart-open-link" href="#"><div class="w-inline-block">Cart</div><div class="cart-quantity-wrapper"><div>(</div><div data-wf-bindings="%5B%7B%22innerHTML%22%3A%7B%22type%22%3A%22Number%22%2C%22filter%22%3A%7B%22type%22%3A%22numberPrecision%22%2C%22params%22%3A%5B%220%22%2C%22numberPrecision%22%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItemsCount%22%7D%7D%5D" class="w-commerce-commercecartopenlinkcount cart-quantity">0</div><div>)</div></div></a><div style="display:none" class="w-commerce-commercecartcontainerwrapper w-commerce-commercecartcontainerwrapper--cartType-modal" data-node-type="commerce-cart-container-wrapper">
+                                <div data-node-type="commerce-cart-container" role="dialog" class="w-commerce-commercecartcontainer cart-container">
+                                    <div class="w-commerce-commercecartheader cart-header"><h4 class="w-commerce-commercecartheading large-text">Your Cart</h4><a class="w-commerce-commercecartcloselink close-button w-inline-block" role="button" aria-label="Close cart" data-node-type="commerce-cart-close-link"><img src="images/interface-icon-menu-cross.svg" alt="Close menu icon" class="checkout-close-icon" /></a></div><div class="w-commerce-commercecartformwrapper">
+                                        <form style="display:none" class="w-commerce-commercecartform" data-node-type="commerce-cart-form">
+                                            <script type="text/x-wf-template" id="wf-template-1f32b2ef-5d23-d0af-1824-dc4af2dc2d01">%3Cdiv%20class%3D%22w-commerce-commercecartitem%20cart-item%22%3E%3Cimg%20data-wf-bindings%3D%22%255B%257B%2522src%2522%253A%257B%2522type%2522%253A%2522ImageRef%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.sku.f_main_image_4dr%2522%257D%257D%255D%22%20src%3D%22%22%20alt%3D%22%22%20class%3D%22w-commerce-commercecartitemimage%20w-dyn-bind-empty%22%2F%3E%3Cdiv%20class%3D%22w-commerce-commercecartiteminfo%22%3E%3Cdiv%20data-wf-bindings%3D%22%255B%257B%2522innerHTML%2522%253A%257B%2522type%2522%253A%2522PlainText%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.product.f_name_%2522%257D%257D%255D%22%20class%3D%22w-commerce-commercecartproductname%20checkout-bold%20w-dyn-bind-empty%22%3E%3C%2Fdiv%3E%3Cdiv%20data-wf-bindings%3D%22%255B%257B%2522innerHTML%2522%253A%257B%2522type%2522%253A%2522CommercePrice%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522price%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.price%2522%257D%257D%255D%22%3E%24%C2%A00.00%C2%A0USD%3C%2Fdiv%3E%3Cscript%20type%3D%22text%2Fx-wf-template%22%20id%3D%22wf-template-1f32b2ef-5d23-d0af-1824-dc4af2dc2d07%22%3E%253Cli%253E%253Cspan%2520data-wf-bindings%253D%2522%25255B%25257B%252522innerHTML%252522%25253A%25257B%252522type%252522%25253A%252522PlainText%252522%25252C%252522filter%252522%25253A%25257B%252522type%252522%25253A%252522identity%252522%25252C%252522params%252522%25253A%25255B%25255D%25257D%25252C%252522dataPath%252522%25253A%252522database.commerceOrder.userItems%25255B%25255D.product.f_sku_properties_3dr%25255B%25255D.name%252522%25257D%25257D%25255D%2522%2520class%253D%2522w-dyn-bind-empty%2522%253E%253C%252Fspan%253E%253Cspan%253E%253A%2520%253C%252Fspan%253E%253Cspan%2520data-wf-bindings%253D%2522%25255B%25257B%252522innerHTML%252522%25253A%25257B%252522type%252522%25253A%252522CommercePropValues%252522%25252C%252522filter%252522%25253A%25257B%252522type%252522%25253A%252522identity%252522%25252C%252522params%252522%25253A%25255B%25255D%25257D%25252C%252522dataPath%252522%25253A%252522database.commerceOrder.userItems%25255B%25255D.product.f_sku_properties_3dr%25255B%25255D%252522%25257D%25257D%25255D%2522%2520class%253D%2522w-dyn-bind-empty%2522%253E%253C%252Fspan%253E%253C%252Fli%253E%3C%2Fscript%3E%3Cul%20data-wf-bindings%3D%22%255B%257B%2522optionSets%2522%253A%257B%2522type%2522%253A%2522CommercePropTable%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.product.f_sku_properties_3dr%5B%5D%2522%257D%257D%252C%257B%2522optionValues%2522%253A%257B%2522type%2522%253A%2522CommercePropValues%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.sku.f_sku_values_3dr%2522%257D%257D%255D%22%20class%3D%22w-commerce-commercecartoptionlist%22%20data-wf-collection%3D%22database.commerceOrder.userItems%255B%255D.product.f_sku_properties_3dr%22%20data-wf-template-id%3D%22wf-template-1f32b2ef-5d23-d0af-1824-dc4af2dc2d07%22%3E%3Cli%3E%3Cspan%20data-wf-bindings%3D%22%255B%257B%2522innerHTML%2522%253A%257B%2522type%2522%253A%2522PlainText%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.product.f_sku_properties_3dr%255B%255D.name%2522%257D%257D%255D%22%20class%3D%22w-dyn-bind-empty%22%3E%3C%2Fspan%3E%3Cspan%3E%3A%20%3C%2Fspan%3E%3Cspan%20data-wf-bindings%3D%22%255B%257B%2522innerHTML%2522%253A%257B%2522type%2522%253A%2522CommercePropValues%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.product.f_sku_properties_3dr%255B%255D%2522%257D%257D%255D%22%20class%3D%22w-dyn-bind-empty%22%3E%3C%2Fspan%3E%3C%2Fli%3E%3C%2Ful%3E%3Ca%20href%3D%22%23%22%20role%3D%22button%22%20data-wf-bindings%3D%22%255B%257B%2522data-commerce-sku-id%2522%253A%257B%2522type%2522%253A%2522ItemRef%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.sku.id%2522%257D%257D%255D%22%20class%3D%22remove-button%20w-inline-block%22%20data-wf-cart-action%3D%22remove-item%22%20data-commerce-sku-id%3D%22%22%20aria-label%3D%22Remove%20item%20from%20cart%22%3E%3Cdiv%3ERemove%3C%2Fdiv%3E%3C%2Fa%3E%3C%2Fdiv%3E%3Cinput%20aria-label%3D%22Update%20quantity%22%20data-wf-bindings%3D%22%255B%257B%2522value%2522%253A%257B%2522type%2522%253A%2522Number%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522numberPrecision%2522%252C%2522params%2522%253A%255B%25220%2522%252C%2522numberPrecision%2522%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.count%2522%257D%257D%252C%257B%2522data-commerce-sku-id%2522%253A%257B%2522type%2522%253A%2522ItemRef%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.sku.id%2522%257D%257D%255D%22%20data-wf-conditions%3D%22%257B%2522condition%2522%253A%257B%2522fields%2522%253A%257B%2522product%253Aec-product-type%2522%253A%257B%2522ne%2522%253A%2522e348fd487d0102946c9179d2a94bb613%2522%252C%2522type%2522%253A%2522Option%2522%257D%257D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D%2522%257D%22%20class%3D%22w-commerce-commercecartquantity%20cart-quantity-2%22%20required%3D%22%22%20pattern%3D%22%5E%5B0-9%5D%2B%24%22%20inputMode%3D%22numeric%22%20type%3D%22number%22%20name%3D%22quantity%22%20autoComplete%3D%22off%22%20data-wf-cart-action%3D%22update-item-quantity%22%20data-commerce-sku-id%3D%22%22%20value%3D%221%22%2F%3E%3C%2Fdiv%3E</script><div class="w-commerce-commercecartlist cart-list" data-wf-collection="database.commerceOrder.userItems" data-wf-template-id="wf-template-1f32b2ef-5d23-d0af-1824-dc4af2dc2d01">
+                                                <div class="w-commerce-commercecartitem cart-item">
+                                                    <img data-wf-bindings="%5B%7B%22src%22%3A%7B%22type%22%3A%22ImageRef%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.sku.f_main_image_4dr%22%7D%7D%5D" src="" alt="" class="w-commerce-commercecartitemimage w-dyn-bind-empty" /><div class="w-commerce-commercecartiteminfo">
+                                                        <div data-wf-bindings="%5B%7B%22innerHTML%22%3A%7B%22type%22%3A%22PlainText%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.product.f_name_%22%7D%7D%5D" class="w-commerce-commercecartproductname checkout-bold w-dyn-bind-empty"></div><div data-wf-bindings="%5B%7B%22innerHTML%22%3A%7B%22type%22%3A%22CommercePrice%22%2C%22filter%22%3A%7B%22type%22%3A%22price%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.price%22%7D%7D%5D">$ 0.00 USD</div>
+                                                        <script type="text/x-wf-template" id="wf-template-1f32b2ef-5d23-d0af-1824-dc4af2dc2d07">%3Cli%3E%3Cspan%20data-wf-bindings%3D%22%255B%257B%2522innerHTML%2522%253A%257B%2522type%2522%253A%2522PlainText%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.product.f_sku_properties_3dr%255B%255D.name%2522%257D%257D%255D%22%20class%3D%22w-dyn-bind-empty%22%3E%3C%2Fspan%3E%3Cspan%3E%3A%20%3C%2Fspan%3E%3Cspan%20data-wf-bindings%3D%22%255B%257B%2522innerHTML%2522%253A%257B%2522type%2522%253A%2522CommercePropValues%2522%252C%2522filter%2522%253A%257B%2522type%2522%253A%2522identity%2522%252C%2522params%2522%253A%255B%255D%257D%252C%2522dataPath%2522%253A%2522database.commerceOrder.userItems%255B%255D.product.f_sku_properties_3dr%255B%255D%2522%257D%257D%255D%22%20class%3D%22w-dyn-bind-empty%22%3E%3C%2Fspan%3E%3C%2Fli%3E</script><ul data-wf-bindings="%5B%7B%22optionSets%22%3A%7B%22type%22%3A%22CommercePropTable%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.product.f_sku_properties_3dr[]%22%7D%7D%2C%7B%22optionValues%22%3A%7B%22type%22%3A%22CommercePropValues%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.sku.f_sku_values_3dr%22%7D%7D%5D" class="w-commerce-commercecartoptionlist" data-wf-collection="database.commerceOrder.userItems%5B%5D.product.f_sku_properties_3dr" data-wf-template-id="wf-template-1f32b2ef-5d23-d0af-1824-dc4af2dc2d07"><li><span data-wf-bindings="%5B%7B%22innerHTML%22%3A%7B%22type%22%3A%22PlainText%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.product.f_sku_properties_3dr%5B%5D.name%22%7D%7D%5D" class="w-dyn-bind-empty"></span><span>: </span><span data-wf-bindings="%5B%7B%22innerHTML%22%3A%7B%22type%22%3A%22CommercePropValues%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.product.f_sku_properties_3dr%5B%5D%22%7D%7D%5D" class="w-dyn-bind-empty"></span></li></ul><a href="#" role="button" data-wf-bindings="%5B%7B%22data-commerce-sku-id%22%3A%7B%22type%22%3A%22ItemRef%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.sku.id%22%7D%7D%5D" class="remove-button w-inline-block" data-wf-cart-action="remove-item" data-commerce-sku-id="" aria-label="Remove item from cart"><div>Remove</div></a>
+                                                    </div><input aria-label="Update quantity" data-wf-bindings="%5B%7B%22value%22%3A%7B%22type%22%3A%22Number%22%2C%22filter%22%3A%7B%22type%22%3A%22numberPrecision%22%2C%22params%22%3A%5B%220%22%2C%22numberPrecision%22%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.count%22%7D%7D%2C%7B%22data-commerce-sku-id%22%3A%7B%22type%22%3A%22ItemRef%22%2C%22filter%22%3A%7B%22type%22%3A%22identity%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D.sku.id%22%7D%7D%5D" data-wf-conditions="%7B%22condition%22%3A%7B%22fields%22%3A%7B%22product%3Aec-product-type%22%3A%7B%22ne%22%3A%22e348fd487d0102946c9179d2a94bb613%22%2C%22type%22%3A%22Option%22%7D%7D%7D%2C%22dataPath%22%3A%22database.commerceOrder.userItems%5B%5D%22%7D" class="w-commerce-commercecartquantity cart-quantity-2" required="" pattern="^[0-9]+$" inputMode="numeric" type="number" name="quantity" autoComplete="off" data-wf-cart-action="update-item-quantity" data-commerce-sku-id="" value="1" />
+                                                </div>
+                                            </div><div class="w-commerce-commercecartfooter cart-footer"><div aria-atomic="true" aria-live="polite" class="w-commerce-commercecartlineitem"><div>Subtotal</div><div data-wf-bindings="%5B%7B%22innerHTML%22%3A%7B%22type%22%3A%22CommercePrice%22%2C%22filter%22%3A%7B%22type%22%3A%22price%22%2C%22params%22%3A%5B%5D%7D%2C%22dataPath%22%3A%22database.commerceOrder.subtotal%22%7D%7D%5D" class="w-commerce-commercecartordervalue checkout-bold"></div></div><div><div data-node-type="commerce-cart-quick-checkout-actions" style="display:none"><a data-node-type="commerce-cart-apple-pay-button" role="button" aria-label="Apple Pay" aria-haspopup="dialog" style="background-image:-webkit-named-image(apple-pay-logo-white);background-size:100% 50%;background-position:50% 50%;background-repeat:no-repeat" class="w-commerce-commercecartapplepaybutton" tabindex="0"><div></div></a><a data-node-type="commerce-cart-quick-checkout-button" role="button" tabindex="0" aria-haspopup="dialog" style="display:none" class="w-commerce-commercecartquickcheckoutbutton"><svg class="w-commerce-commercequickcheckoutgoogleicon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16"><defs><polygon id="google-mark-a" points="0 .329 3.494 .329 3.494 7.649 0 7.649"></polygon><polygon id="google-mark-c" points=".894 0 13.169 0 13.169 6.443 .894 6.443"></polygon></defs><g fill="none" fill-rule="evenodd"><path fill="#4285F4" d="M10.5967,12.0469 L10.5967,14.0649 L13.1167,14.0649 C14.6047,12.6759 15.4577,10.6209 15.4577,8.1779 C15.4577,7.6339 15.4137,7.0889 15.3257,6.5559 L7.8887,6.5559 L7.8887,9.6329 L12.1507,9.6329 C11.9767,10.6119 11.4147,11.4899 10.5967,12.0469"></path><path fill="#34A853" d="M7.8887,16 C10.0137,16 11.8107,15.289 13.1147,14.067 C13.1147,14.066 13.1157,14.065 13.1167,14.064 L10.5967,12.047 C10.5877,12.053 10.5807,12.061 10.5727,12.067 C9.8607,12.556 8.9507,12.833 7.8887,12.833 C5.8577,12.833 4.1387,11.457 3.4937,9.605 L0.8747,9.605 L0.8747,11.648 C2.2197,14.319 4.9287,16 7.8887,16"></path><g transform="translate(0 4)"><mask id="google-mark-b" fill="#fff"><use xlink:href="#google-mark-a"></use></mask><path fill="#FBBC04" d="M3.4639,5.5337 C3.1369,4.5477 3.1359,3.4727 3.4609,2.4757 L3.4639,2.4777 C3.4679,2.4657 3.4749,2.4547 3.4789,2.4427 L3.4939,0.3287 L0.8939,0.3287 C0.8799,0.3577 0.8599,0.3827 0.8459,0.4117 C-0.2821,2.6667 -0.2821,5.3337 0.8459,7.5887 L0.8459,7.5997 C0.8549,7.6167 0.8659,7.6317 0.8749,7.6487 L3.4939,5.6057 C3.4849,5.5807 3.4729,5.5587 3.4639,5.5337" mask="url(#google-mark-b)"></path></g><mask id="google-mark-d" fill="#fff"><use xlink:href="#google-mark-c"></use></mask><path fill="#EA4335" d="M0.894,4.3291 L3.478,6.4431 C4.113,4.5611 5.843,3.1671 7.889,3.1671 C9.018,3.1451 10.102,3.5781 10.912,4.3671 L13.169,2.0781 C11.733,0.7231 9.85,-0.0219 7.889,0.0001 C4.941,0.0001 2.245,1.6791 0.894,4.3291" mask="url(#google-mark-d)"></path></g></svg><svg class="w-commerce-commercequickcheckoutmicrosofticon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><g fill="none" fill-rule="evenodd"><polygon fill="#F05022" points="7 7 1 7 1 1 7 1"></polygon><polygon fill="#7DB902" points="15 7 9 7 9 1 15 1"></polygon><polygon fill="#00A4EE" points="7 15 1 15 1 9 7 9"></polygon><polygon fill="#FFB700" points="15 15 9 15 9 9 15 9"></polygon></g></svg><div>Pay with browser.</div></a></div><a href="/checkout" value="Continue to Checkout" class="w-commerce-commercecartcheckoutbutton button" data-loading-text="Hang Tight..." data-node-type="cart-checkout-button">Continue to Checkout</a></div></div>
+                                        </form><div class="w-commerce-commercecartemptystate"><div aria-label="This cart is empty" aria-live="polite">No items found.</div></div><div aria-live="assertive" style="display:none" data-node-type="commerce-cart-error" class="w-commerce-commercecarterrorstate"><div class="w-cart-error-msg" data-w-cart-quantity-error="Product is not available in this quantity." data-w-cart-general-error="Something went wrong when adding this item to the cart." data-w-cart-checkout-error="Checkout is disabled on this site." data-w-cart-cart_order_min-error="The order minimum was not met. Add more items to your cart to continue." data-w-cart-subscription_error-error="Before you purchase, please use your email invite to verify your address so we can send order updates.">Product is not available in this quantity.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><div class="menu-button w-nav-button"><div class="menu-icon-wrapper"><img src="images/interface-icon-menu.svg" loading="lazy" alt="Open menu icon" class="open-menu-icon" /><img src="images/interface-icon-menu-cross.svg" loading="lazy" alt="Close menu icon" class="open-menu-icon" /></div></div><div class="nav-button-wrapper"><a data-wf--button--variant="default" href="https://mmra.re/purchaseandersen" target="_blank" class="button w-inline-block"><div class="button-text-wrapper"><div class="button-text">Buy template</div><div class="button-text">Buy template</div></div></a></div>
+                    </div>
+                </div>
+            </div><div class="navbar-backdrop"></div>
+        </div>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer>
+        <section class="footer"><div class="container---main"><div class="footer-wrapper"><div class="footer-top"><div class="footer-subscribe"><div>Join our newsletter</div><div class="form-block footer-form-block w-form"><form id="email-form" name="email-form" data-name="Email Form" method="get" class="footer-subscribe-form" data-wf-page-id="6789d5b2099e81e88395d293" data-wf-element-id="60b24e1e-48f7-e337-4200-0ef058454b2f"><input class="footer-subscribe-input w-input" maxlength="256" name="email-2" data-name="Email 2" placeholder="Email" type="email" id="email-2" required="" /><div class="footer-subscribe-button-wrapper"><input type="submit" data-wait="Please wait..." class="footer-subscribe-button w-button" value="Submit" /><img alt="Arrow pointing right icon" src="images/interface-icon-arrow-right-white.svg" class="footer-button-icon" /></div></form><div class="form-success w-form-done"><div>Thanks for subscribing!</div></div><div class="form-error w-form-fail"><div>There was an error submitting the form.</div></div></div><div class="small-text muted-text">We never share your information</div></div><div class="footer-menus-grid"><div class="footer-contact-button"><div class="footer-contact-group"><div class="footer-contact-item"><div>General enquiries</div><a data-wf--arrow-hover-link--variant="white" href="#" class="arrow-hover-link w-variant-20ae16cd-e32b-9598-6279-b8d1d7fabfd3 w-inline-block"><div class="arrow-hover-icon-wrapper"><img src="images/interface-icon-arrow-right-dark.svg" alt="Arrow pointing right icon" class="arrow-hover-icon" /></div><div class="arrow-link-text">hello@website.com</div></a></div><div class="footer-contact-item"><div>New business</div><a data-wf--arrow-hover-link--variant="white" href="#" class="arrow-hover-link w-variant-20ae16cd-e32b-9598-6279-b8d1d7fabfd3 w-inline-block"><div class="arrow-hover-icon-wrapper"><img src="images/interface-icon-arrow-right-dark.svg" alt="Arrow pointing right icon" class="arrow-hover-icon" /></div><div class="arrow-link-text">work@website.com</div></a></div><div class="footer-contact-item"><div>Address</div><div class="white-body-text">350 High St<br />Hawthorn, Victoria 3144<br />Australia</div></div></div><a data-wf--button--variant="white" href="/" aria-current="page" class="button w-variant-81d49abd-d037-3e85-fc56-0b1a90a282ef w-inline-block w--current"><div class="button-text-wrapper"><div class="button-text">See all 40 pages</div><div class="button-text">See all 40 pages</div></div></a></div><div class="footer-links"><div>Quick links</div><a href="/home/home-1" class="white-link">Home 1</a><a href="/company/about-1" class="white-link">About 1</a><a href="/work/work-1" class="white-link">Work 1</a><a href="/company/pricing" class="white-link">Pricing</a><a href="/company/careers" class="white-link">Careers</a><a href="/company/blog-1" class="white-link">Blog 1</a><a href="/company/contact-1" class="white-link">Contact 1</a><a href="/" aria-current="page" class="white-link w--current">See all pages</a></div></div></div><div class="footer-bottom"><a href="/" aria-current="page" class="w-inline-block w--current"><img alt="Company Logo" src="images/logo-white.svg" class="footer-large-logo" /></a><div class="footer-copyright-links"><div class="small-text muted-text">© Copyright 2025 <a href="https://link.medium-rare-templates-shop.workers.dev/?t=https%3A%2F%2Fmediumrare.shop%2F%3Futm_source%3Dwebflow.io%26utm_medium%3Dtemplate-demo%26utm_campaign%3DAndersen%2520Webflow%2520Demo%26utm_content%3DFooter%2520Copyright%2520Shop%2520Link&amp;a=andersen&amp;p=home" as="document" target="_blank" class="white-link inside-muted">Medium Rare</a><link rel="prefetch" href="https://link.medium-rare-templates-shop.workers.dev/?t=https%3A%2F%2Fmediumrare.shop%2F%3Futm_source%3Dwebflow.io%26utm_medium%3Dtemplate-demo%26utm_campaign%3DAndersen%2520Webflow%2520Demo%26utm_content%3DFooter%2520Copyright%2520Shop%2520Link&amp;a=andersen&amp;p=home" />. <a href="https://mediumrare.shop/platform/webflow-templates?utm_source=webflow.io&amp;utm_medium=template-demo&amp;utm_campaign=Andersen%20Webflow%20Demo&amp;utm_content=Footer%20Webflow%20See%20more%20Templates" target="_blank" class="white-link inside-muted">Browse more Webflow Templates</a><link rel="prefetch" href="https://mediumrare.shop/platform/webflow-templates?utm_source=webflow.io&amp;utm_medium=template-demo&amp;utm_campaign=Andersen%20Webflow%20Demo&amp;utm_content=Footer%20Webflow%20See%20more%20Templates" /></div><div class="footer-supplemental-links"><a href="/template/licenses" class="small-text muted-white-link">Licenses</a><a href="/template/style-guide" class="small-text muted-white-link">Style Guide</a></div></div><div class="horizontal-line white"></div><div class="small-text muted-text">This text is a legal disclaimer designed for the footer of a website. Begin with a statement acknowledging the company&#x27;s registration status. This should include a placeholder for a generic location and a fictitious registration number, for example, &quot;Registered in [Location], USA (No. XX-123456)&quot;. The text should mention the company&#x27;s authorization under a relevant state-level oversight department, citing a specific act and including a placeholder for the license number. Mention the company&#x27;s authorization under a specific state department, citing a relevant act. Include a placeholder for a license number, like &quot;Authorized by the [State Department of Business Oversight] under the [State Money Transmission Act] (License No. YZ-987654).&quot;</div></div></div></div></section>
+
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="~/js/jquery.js" asp-append-version="true"></script>
+    <script src="~/js/webflow-script.js" asp-append-version="true"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
+
+
